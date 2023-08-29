@@ -2,7 +2,7 @@
 
 ## Create the conda environment
 
-    conda create -n plp numpy scipy astropy matplotlib pandas jinja2 ipython jupyter simplejson
+    conda create -n plp numpy scipy astropy matplotlib pandas jinja2 ipython jupyter simplejson pypeit
 
 ## Activate the conda environment
 
